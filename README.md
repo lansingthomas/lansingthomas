@@ -1,6 +1,5 @@
 ### Hi, I’m @lansingthomas
-- I’m interested in UX as well as product & service design. 
-- I’m eagerly awaiting Nyxt, the personalized research engine and power browser.
+- Product & service design. 
 - I like visual and sound art :)
 
 <!---
